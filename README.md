@@ -29,34 +29,27 @@ Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang a
 ### 🛠️ Tech Stack & Tools
 
 <p align="center">
-  <!-- FRONTEND -->
-  <img src="./tech-badges-animated/html5.svg" alt="HTML5" />
-  <img src="./tech-badges-animated/css3.svg" alt="CSS3" />
-  <img src="./tech-badges-animated/tailwind.svg" alt="Tailwind CSS" />
-  <img src="./tech-badges-animated/javascript.svg" alt="JavaScript" />
-  <img src="./tech-badges-animated/vue.svg" alt="Vue.js" />
-  <br />
-  <!-- BACKEND & DATABASE -->
-  <img src="./tech-badges-animated/php.svg" alt="PHP" />
-  <img src="./tech-badges-animated/laravel.svg" alt="Laravel" />
-  <img src="./tech-badges-animated/nodejs.svg" alt="Node.js" />
-  <img src="./tech-badges-animated/express.svg" alt="Express.js" />
-  <img src="./tech-badges-animated/python.svg" alt="Python" />
-  <img src="./tech-badges-animated/mysql.svg" alt="MySQL" />
-  <br />
-  <!-- AI & MOBILE -->
-  <img src="./tech-badges-animated/tensorflow.svg" alt="TensorFlow" />
-  <img src="./tech-badges-animated/yolov8.svg" alt="YOLOv8" />
-  <img src="./tech-badges-animated/opencv.svg" alt="OpenCV" />
-  <img src="./tech-badges-animated/flutter.svg" alt="Flutter" />
-  <img src="./tech-badges-animated/dart.svg" alt="Dart" />
-  <br />
-  <!-- TOOLS -->
-  <img src="./tech-badges-animated/git.svg" alt="Git" />
-  <img src="./tech-badges-animated/github.svg" alt="GitHub" />
-  <img src="./tech-badges-animated/vscode.svg" alt="VS Code" />
+  <img src="tech-badges-animated/html5.svg" alt="HTML5" />
+  <img src="tech-badges-animated/css3.svg" alt="CSS3" />
+  <img src="tech-badges-animated/tailwind.svg" alt="Tailwind CSS" />
+  <img src="tech-badges-animated/javascript.svg" alt="JavaScript" />
+  <img src="tech-badges-animated/vue.svg" alt="Vue.js" />
+  <img src="tech-badges-animated/php.svg" alt="PHP" />
+  <img src="tech-badges-animated/laravel.svg" alt="Laravel" />
+  <img src="tech-badges-animated/nodejs.svg" alt="Node.js" />
+  <img src="tech-badges-animated/express.svg" alt="Express.js" />
+  <img src="tech-badges-animated/python.svg" alt="Python" />
+  <img src="tech-badges-animated/mysql.svg" alt="MySQL" />
+  <img src="tech-badges-animated/tensorflow.svg" alt="TensorFlow" />
+  <img src="tech-badges-animated/yolov8.svg" alt="YOLOv8" />
+  <img src="tech-badges-animated/opencv.svg" alt="OpenCV" />
+  <img src="tech-badges-animated/flutter.svg" alt="Flutter" />
+  <img src="tech-badges-animated/dart.svg" alt="Dart" />
+  <img src="tech-badges-animated/git.svg" alt="Git" />
+  <img src="tech-badges-animated/github.svg" alt="GitHub" />
+  <img src="tech-badges-animated/vscode.svg" alt="VS Code" />
 </p>
----
+
 
 ### Featured Projects
 
@@ -68,12 +61,12 @@ Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang a
         Aplikasi web katering <i>full-stack</i> dengan fitur <b>CRUD Admin</b>, manajemen status autentikasi/login, serta integrasi <b>Express.js REST API</b>.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" />
-        <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
-        <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
+        <img src="tech-badges-animated/nodejs.svg" alt="Node.js" />
+        <img src="tech-badges-animated/express.svg" alt="Express.js" />
+        <img src="tech-badges-animated/javascript.svg" alt="JavaScript" />
       </p>
 <p align="center">
-  <a href="https://github.com/Dlyaan45/NAMA-REPO-ANDA">
+  <a href="https://github.com/Dlyaan45/NabilCatering">
     <img src="./btn-repo.svg" alt="Lihat Repositori" />
   </a>
 </p>
@@ -84,12 +77,12 @@ Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang a
         Prototipe sistem <i>Quality Control</i> berbasis <i>Computer Vision</i> secara luring untuk UMKM <b>Gethuk Muria Asmoro</b>: sortir singkong, deteksi retak adonan, dan kontrol warna gorengan dengan <i>failsafe timer</i>.
       </p>
       <p align="center">
-        <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/YOLOv8-f59e0b?style=flat-square&logo=yolo&logoColor=white" alt="YOLOv8" />
-        <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
+        <img src="tech-badges-animated/python.svg" alt="Python" />
+        <img src="tech-badges-animated/yolov8.svg" alt="YOLOv8" />
+        <img src="tech-badges-animated/opencv.svg" alt="OpenCV" />
       </p>
 <p align="center">
-  <a href="https://github.com/Dlyaan45/NAMA-REPO-ANDA">
+  <a href="https://github.com/Dlyaan45/GethukNyimut">
     <img src="./btn-repo.svg" alt="Lihat Repositori" />
   </a>
 </p>
@@ -101,35 +94,35 @@ Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang a
 
 ### GitHub Stats
 <p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Dlyaan45&show_icons=true&bg_color=0d1117&title_color=f59e0b&icon_color=f59e0b&text_color=e6edf3&hide_border=true" alt="GitHub Stats" />
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dlyaan45&layout=compact&bg_color=0d1117&title_color=f59e0b&text_color=e6edf3&hide_border=true" alt="Top Languages" />
+  <img height="195" src="connect-badges/github-stats.svg" alt="GitHub Stats" />
+  <img height="195" src="connect-badges/top-langs.svg" alt="Top Languages" />
 </p>
 
 <p align="center">
-  <img src="https://streak-stats.demolab.com?user=Dlyaan45&theme=dark&background=0d1117&ring=f59e0b&fire=f59e0b&currStreakLabel=f59e0b&hide_border=true" alt="GitHub Streak" />
+  <img src="connect-badges/streak.svg" alt="GitHub Streak" />
 </p>
 
 ---
 
-### Connect With Me
+<p align="center">
+  <img src="connect-badges/connect-header.svg" alt="Connect With Me" />
+</p>
+
 <p align="center">
   <a href="https://github.com/Dlyaan45">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=f59e0b" alt="GitHub" />
+    <img src="connect-badges/connect-github.svg" alt="GitHub" />
   </a>
-  <!-- Hapus tanda komentar di bawah jika ingin menambahkan LinkedIn atau Email -->
-  <!--
-  <a href="https://linkedin.com/in/username-anda">
-    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  <a href="https://linkedin.com/in/USERNAME-KAMU">
+    <img src="connect-badges/connect-linkedin.svg" alt="LinkedIn" />
   </a>
-  <a href="mailto:email@anda.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  <a href="mailto:EMAIL-KAMU@gmail.com">
+    <img src="connect-badges/connect-email.svg" alt="Email" />
   </a>
-  -->
 </p>
+
 <!-- PROFILE BADGES -->
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Dlyaan45&label=Profile%20Views&color=f59e0b&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/Dlyaan45?label=Followers&style=flat-square&color=d97706&logo=github" alt="Followers" />
+  <img src="connect-badges/github-stats.svg" alt="GitHub Stats" />
 </p>
 
 
