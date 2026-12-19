@@ -93,6 +93,7 @@ Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang a
 ---
 
 ### GitHub Stats
+
 <p align="center">
   <img height="195" src="connect-badges/github-stats.svg" alt="GitHub Stats" />
   <img height="195" src="connect-badges/top-langs.svg" alt="Top Languages" />
@@ -122,7 +123,7 @@ Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang a
 
 <!-- PROFILE BADGES -->
 <p align="center">
-  <img src="connect-badges/github-stats.svg" alt="GitHub Stats" />
+  <img src="connect-badges/github-summary.svg" alt="GitHub Summary" />
 </p>
 
 
