@@ -1,6 +1,6 @@
 <!-- HEADER BANNER -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:d97706,100:f59e0b&height=190&section=header&text=Hi,%20I'm%20Dlyaan45&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%7C%20Web%20Development%20%7C%20Computer%20Vision&descAlignY=62&descSize=18" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:d97706,100:f59e0b&height=190&section=header&text=Hi,%20I'm%20Adlie%20Ananva&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Full-Stack%20%7C%20Web%20Development%20%7C%20Computer%20Vision&descAlignY=62&descSize=18" width="100%" />
 </p>
 
 <!-- TYPING ANIMATION -->
@@ -8,11 +8,6 @@
   <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=500&size=20&duration=3000&pause=1000&color=F59E0B&center=true&vCenter=true&width=650&lines=Full-Stack+%26+Web+Development+Enthusiast;Learning+Laravel,+Vue.js+%26+Modern+JavaScript;Building+Clean+%26+Structured+Web+Applications;Python,+PHP+%26+Iterative+Problem+Solving" alt="Typing SVG" />
 </p>
 
-<!-- PROFILE BADGES -->
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=Dlyaan45&label=Profile%20Views&color=f59e0b&style=flat-square" alt="Profile Views" />
-  <img src="https://img.shields.io/github/followers/Dlyaan45?label=Followers&style=flat-square&color=d97706&logo=github" alt="Followers" />
-</p>
 
 ---
 
@@ -29,11 +24,38 @@ Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang a
 
 ---
 
-### Tech Stack & Tools
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,tailwind,js,php,python,laravel,vue,mysql,nodejs,express,tensorflow,opencv,flutter,dart,git,github,vscode&perline=9&theme=dark" alt="Tech Stack" />
-</p>
+<h3 align="center">🛠️ Tech Stack & Tools</h3>
 
+### 🛠️ Tech Stack & Tools
+
+<p align="center">
+  <!-- FRONTEND -->
+  <img src="./tech-badges-animated/html5.svg" alt="HTML5" />
+  <img src="./tech-badges-animated/css3.svg" alt="CSS3" />
+  <img src="./tech-badges-animated/tailwind.svg" alt="Tailwind CSS" />
+  <img src="./tech-badges-animated/javascript.svg" alt="JavaScript" />
+  <img src="./tech-badges-animated/vue.svg" alt="Vue.js" />
+  <br />
+  <!-- BACKEND & DATABASE -->
+  <img src="./tech-badges-animated/php.svg" alt="PHP" />
+  <img src="./tech-badges-animated/laravel.svg" alt="Laravel" />
+  <img src="./tech-badges-animated/nodejs.svg" alt="Node.js" />
+  <img src="./tech-badges-animated/express.svg" alt="Express.js" />
+  <img src="./tech-badges-animated/python.svg" alt="Python" />
+  <img src="./tech-badges-animated/mysql.svg" alt="MySQL" />
+  <br />
+  <!-- AI & MOBILE -->
+  <img src="./tech-badges-animated/tensorflow.svg" alt="TensorFlow" />
+  <img src="./tech-badges-animated/yolov8.svg" alt="YOLOv8" />
+  <img src="./tech-badges-animated/opencv.svg" alt="OpenCV" />
+  <img src="./tech-badges-animated/flutter.svg" alt="Flutter" />
+  <img src="./tech-badges-animated/dart.svg" alt="Dart" />
+  <br />
+  <!-- TOOLS -->
+  <img src="./tech-badges-animated/git.svg" alt="Git" />
+  <img src="./tech-badges-animated/github.svg" alt="GitHub" />
+  <img src="./tech-badges-animated/vscode.svg" alt="VS Code" />
+</p>
 ---
 
 ### Featured Projects
@@ -73,24 +95,6 @@ Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang a
 </p>
     </td>
   </tr>
-  <tr>
-    <td colspan="2" valign="top">
-      <h4 align="center">Deadline & Task Manager App (Flutter)</h4>
-      <p align="center">
-        Aplikasi mobile manajemen tugas dan tenggat waktu berbasis <b>Flutter</b> dengan fitur <i>refresh indicator</i> serta desain antarmuka bersih bernuansa <b>Teal & Blue</b> (Neumorphism/Glassmorphism).
-      </p>
-      <p align="center">
-        <img src="https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white" alt="Flutter" />
-        <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
-        <img src="https://img.shields.io/badge/UI%2FUX-Teal%20%26%20Blue-14b8a6?style=flat-square" alt="UI/UX" />
-      </p>
-<p align="center">
-  <a href="https://github.com/Dlyaan45/NAMA-REPO-ANDA">
-    <img src="./btn-repo.svg" alt="Lihat Repositori" />
-  </a>
-</p>
-    </td>
-  </tr>
 </table>
 
 ---
@@ -110,7 +114,7 @@ Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang a
 ### Connect With Me
 <p align="center">
   <a href="https://github.com/Dlyaan45">
-    <img src="https://img.shields.io/badge/GitHub-Dlyaan45-181717?style=for-the-badge&logo=github&logoColor=f59e0b" alt="GitHub" />
+    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=f59e0b" alt="GitHub" />
   </a>
   <!-- Hapus tanda komentar di bawah jika ingin menambahkan LinkedIn atau Email -->
   <!--
@@ -122,6 +126,12 @@ Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang a
   </a>
   -->
 </p>
+<!-- PROFILE BADGES -->
+<p align="center">
+  <img src="https://komarev.com/ghpvc/?username=Dlyaan45&label=Profile%20Views&color=f59e0b&style=flat-square" alt="Profile Views" />
+  <img src="https://img.shields.io/github/followers/Dlyaan45?label=Followers&style=flat-square&color=d97706&logo=github" alt="Followers" />
+</p>
+
 
 <!-- FOOTER BANNER -->
 <p align="center">
