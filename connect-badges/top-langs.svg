@@ -15,31 +15,31 @@
   <rect x="2" y="2" width="296" height="191" rx="16" fill="#0d1117" stroke="#f59e0b" stroke-width="1.2" class="pulse"/>
   <rect x="2" y="2" width="296" height="191" rx="16" pathLength="100"
         stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 92" class="runner"/>
-<text x="25" y="38" fill="#f59e0b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="800">Top Languages</text><clipPath id="bar"><rect x="25" y="55" width="250" height="10" rx="5"/></clipPath><g clip-path="url(#bar)"><g class="grow"><rect x="25.00" y="55" width="127.98" height="10" fill="#3572A5"/><rect x="152.98" y="55" width="58.24" height="10" fill="#3178c6"/><rect x="211.22" y="55" width="38.84" height="10" fill="#663399"/><rect x="250.05" y="55" width="11.25" height="10" fill="#f1e05a"/><rect x="261.30" y="55" width="10.85" height="10" fill="#e34c26"/><rect x="272.16" y="55" width="2.84" height="10" fill="#f34b7d"/></g></g>
+<text x="25" y="38" fill="#f59e0b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="17" font-weight="800">Top Languages</text><clipPath id="bar"><rect x="25" y="55" width="250" height="10" rx="5"/></clipPath><g clip-path="url(#bar)"><g class="grow"><rect x="25.00" y="55" width="131.08" height="10" fill="#3572A5"/><rect x="156.08" y="55" width="56.76" height="10" fill="#3178c6"/><rect x="212.84" y="55" width="37.85" height="10" fill="#663399"/><rect x="250.69" y="55" width="10.96" height="10" fill="#f1e05a"/><rect x="261.65" y="55" width="10.58" height="10" fill="#e34c26"/><rect x="272.23" y="55" width="2.77" height="10" fill="#f34b7d"/></g></g>
   <g class="fade" style="animation-delay:0.0s">
     <circle cx="29" cy="91" r="4.5" fill="#3572A5"/>
     <text x="41" y="95" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">Python</text>
-    <text x="41" y="107" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">51.2%</text>
+    <text x="41" y="107" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">52.4%</text>
   </g>
   <g class="fade" style="animation-delay:0.1s">
     <circle cx="159" cy="91" r="4.5" fill="#3178c6"/>
     <text x="171" y="95" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">TypeScript</text>
-    <text x="171" y="107" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">23.3%</text>
+    <text x="171" y="107" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">22.7%</text>
   </g>
   <g class="fade" style="animation-delay:0.2s">
     <circle cx="29" cy="117" r="4.5" fill="#663399"/>
     <text x="41" y="121" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">CSS</text>
-    <text x="41" y="133" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">15.5%</text>
+    <text x="41" y="133" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">15.1%</text>
   </g>
   <g class="fade" style="animation-delay:0.30000000000000004s">
     <circle cx="159" cy="117" r="4.5" fill="#f1e05a"/>
     <text x="171" y="121" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">JavaScript</text>
-    <text x="171" y="133" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">4.5%</text>
+    <text x="171" y="133" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">4.4%</text>
   </g>
   <g class="fade" style="animation-delay:0.4s">
     <circle cx="29" cy="143" r="4.5" fill="#e34c26"/>
     <text x="41" y="147" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12">HTML</text>
-    <text x="41" y="159" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">4.3%</text>
+    <text x="41" y="159" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10">4.2%</text>
   </g>
   <g class="fade" style="animation-delay:0.5s">
     <circle cx="159" cy="143" r="4.5" fill="#f34b7d"/>
