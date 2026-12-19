@@ -1,7 +1,7 @@
 import json
 import os
 import urllib.request
-from datetime import date, datetime, timedelta
+from datetime import date, datetime, timedelta, timezone
 from xml.sax.saxutils import escape
 
 USER = "Dlyaan45"
@@ -10,6 +10,9 @@ TOKEN = os.environ.get("GH_STATS_TOKEN") or os.environ.get("GITHUB_TOKEN")
 FONT = "-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif"
 AMBER, AMBER_LIGHT = "#f59e0b", "#fbbf24"
 TEXT, MUTED, BG = "#e6edf3", "#8b949e", "#0d1117"
+
+if not TOKEN:
+    raise SystemExit("Token tidak ditemukan. Set GITHUB_TOKEN atau GH_STATS_TOKEN.")
 
 os.makedirs(OUT_DIR, exist_ok=True)
 
@@ -36,6 +39,8 @@ PROFILE_Q = """
 query($login:String!){
   user(login:$login){
     createdAt
+    followers{ totalCount }
+    publicRepos: repositories(privacy:PUBLIC){ totalCount }
     pullRequests{ totalCount }
     issues{ totalCount }
     repositoriesContributedTo(first:1, contributionTypes:[COMMIT,ISSUE,PULL_REQUEST,REPOSITORY]){ totalCount }
@@ -65,6 +70,8 @@ profile = gql(PROFILE_Q, {"login": USER})["user"]
 repos = profile["repositories"]["nodes"]
 
 stars = sum(r["stargazerCount"] for r in repos)
+followers = profile["followers"]["totalCount"]
+public_repos = profile["publicRepos"]["totalCount"]
 prs = profile["pullRequests"]["totalCount"]
 issues = profile["issues"]["totalCount"]
 contributed_to = profile["repositoriesContributedTo"]["totalCount"]
@@ -81,7 +88,7 @@ for r in repos:
 start_year = int(profile["createdAt"][:4])
 total_commits = 0
 days = {}
-for y in range(start_year, datetime.utcnow().year + 1):
+for y in range(start_year, datetime.now(timezone.utc).year + 1):
     c = gql(YEAR_Q, {
         "login": USER,
         "from": f"{y}-01-01T00:00:00Z",
@@ -149,6 +156,24 @@ def fmt(n):
     return f"{n:,}"
 
 
+def summary_card():
+    """Kartu ringkas lama: Followers, Repos, Stars."""
+    items = [("FOLLOWERS", followers), ("REPOS", public_repos), ("STARS", stars)]
+    w, h = 480, 90
+    cell = w / len(items)
+    body = ""
+    for i, (label, val) in enumerate(items):
+        cx = cell * i + cell / 2
+        body += f'''
+  <g class="glow" style="animation-delay:{i*0.3}s">
+    <text x="{cx}" y="46" text-anchor="middle" fill="{AMBER}" font-family="{FONT}" font-size="26" font-weight="800">{fmt(val)}</text>
+  </g>
+  <text x="{cx}" y="68" text-anchor="middle" fill="{MUTED}" font-family="{FONT}" font-size="10.5" font-weight="600" letter-spacing="2">{label}</text>'''
+        if i > 0:
+            body += f'\n  <line x1="{cell*i}" y1="22" x2="{cell*i}" y2="68" stroke="#30363d" stroke-width="1"/>'
+    return shell(w, h, body)
+
+
 def stats_card():
     rows = [
         ("Total Stars", stars),
@@ -168,7 +193,6 @@ def stats_card():
     <text x="42" y="{y}" fill="{TEXT}" font-family="{FONT}" font-size="13.5">{label}:</text>
     <text x="230" y="{y}" fill="{AMBER}" font-family="{FONT}" font-size="14" font-weight="700">{fmt(val)}</text>
   </g>'''
-    # Kotak total kontribusi di sisi kanan
     body += f'''
   <g class="glow">
     <text x="385" y="105" text-anchor="middle" fill="{AMBER}" font-family="{FONT}" font-size="34" font-weight="800">{fmt(total_contrib)}</text>
@@ -183,7 +207,6 @@ def langs_card():
     w, h = 300, 195
     bar_x, bar_w = 25, w - 50
     body = f'<text x="25" y="38" fill="{AMBER}" font-family="{FONT}" font-size="17" font-weight="800">Top Languages</text>'
-    # bar bertumpuk
     body += f'<clipPath id="bar"><rect x="{bar_x}" y="55" width="{bar_w}" height="10" rx="5"/></clipPath>'
     body += '<g clip-path="url(#bar)"><g class="grow">'
     x = bar_x
@@ -192,7 +215,6 @@ def langs_card():
         body += f'<rect x="{x:.2f}" y="55" width="{seg:.2f}" height="10" fill="{lang_color[name]}"/>'
         x += seg
     body += '</g></g>'
-    # legenda dua kolom
     for i, (name, v) in enumerate(top):
         col, row = i % 2, i // 2
         lx, ly = 25 + col * 130, 95 + row * 26
@@ -242,6 +264,7 @@ def streak_card():
 
 
 for fn, content in [
+    ("github-summary.svg", summary_card()),
     ("github-stats.svg", stats_card()),
     ("top-langs.svg", langs_card()),
     ("streak.svg", streak_card()),
