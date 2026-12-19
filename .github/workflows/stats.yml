@@ -2,12 +2,12 @@ name: Update stats
 
 on:
   schedule:
-    - cron: "0 */0.5 * * *"   # jalan otomatis setiap 6 jam
-  workflow_dispatch:         # bisa dijalankan manual dari tab Actions
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
   push:
     branches: [main]
     paths:
-      - "stats.py"           # jalan juga saat stats.py diubah
+      - "stats.py"
 
 permissions:
   contents: write
