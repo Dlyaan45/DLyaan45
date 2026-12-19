@@ -1,0 +1,32 @@
+<svg width="124" height="38" viewBox="0 0 124 38" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <style>
+    .glow-border { animation: pulseGlow 2.8s ease-in-out infinite; }
+    .shimmer { animation: shimmerSlide 3.6s ease-in-out infinite; }
+    @keyframes pulseGlow {
+      0%, 100% { stroke-opacity: 0.7; }
+      50% { stroke-opacity: 1; }
+    }
+    @keyframes shimmerSlide {
+      0% { transform: translateX(-124px); opacity: 0; }
+      20% { opacity: 0.14; }
+      50% { transform: translateX(124px); opacity: 0.14; }
+      100% { transform: translateX(124px); opacity: 0; }
+    }
+  </style>
+  <defs>
+    <clipPath id="pill-clip">
+      <rect x="2" y="2" width="120" height="34" rx="17"/>
+    </clipPath>
+    <linearGradient id="shimmer-grad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#ffffff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.8"/>
+      <stop offset="100%" stop-color="#ffffff" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <rect x="2" y="2" width="120" height="34" rx="17" fill="#0d1117" stroke="#8b949e" stroke-width="1.4" class="glow-border"/>
+  <g clip-path="url(#pill-clip)">
+    <rect x="0" y="2" width="44" height="34" fill="url(#shimmer-grad)" class="shimmer" transform="skewX(-20)"/>
+  </g>
+  <image x="11" y="10" width="18" height="18" href="data:image/svg+xml;base64,PHN2ZyBmaWxsPSJ3aGl0ZSIgcm9sZT0iaW1nIiB2aWV3Qm94PSIwIDAgMjQgMjQiIHhtbG5zPSJodHRwOi8vd3d3LnczLm9yZy8yMDAwL3N2ZyI+PHRpdGxlPkV4cHJlc3M8L3RpdGxlPjxwYXRoIGQ9Ik0xMi4yNjIgMTYuNjY2aDEuMTQ2bDYuOTc1LTkuMzI1SDE5LjIyem05Ljc3OCAxLjQ0MXYuMDA0bC00LjMzNC01LjcwNi0uNTU3Ljc0IDQuODczIDYuNjgySC45NDVWNC4xNzNoOS41MDVsNS4wMjYgNi43LjU3NC0uNzcyLTQuMzc0LTUuOTI4aC4wMDNsLS43MTktLjk0NUgwdjE3LjU0NGgyNHpNMTAuOTE3IDguNzA1YTMuOCAzLjggMCAwIDAtMS4yOTItMS4xODNxLS43OTYtLjQ1LTEuOTE2LS40NWMtLjc0NiAwLTEuMzcuMTQtMS45MDYuNDI0YTMuNzYgMy43NiAwIDAgMC0xLjMxIDEuMTIgNC45IDQuOSAwIDAgMC0uNzUgMS41ODEgNy4xNyA3LjE3IDAgMCAwIDAgMy42OTZjLjE0OC41NjcuNDAyIDEuMTAxLjc1IDEuNTczYTMuNSAzLjUgMCAwIDAgMS4zMSAxLjA2NnEuODAzLjM5IDEuOTA2LjM4OSAxLjc3IDAgMi43MzktLjg2OC45NjYtLjg2NyAxLjMyOC0yLjQ1N2gtMS4xMzlxLS4yNzEgMS4wODQtLjk3NyAxLjczNC0uNzA0LjY1MS0xLjk1Mi42NS0uODEyIDAtMS4zOTItLjM0MmEzLjEgMy4xIDAgMCAxLS45NTctLjg2OSAzLjUgMy41IDAgMCAxLS41NTEtMS4xODIgNSA1IDAgMCAxLS4xNy0xLjEzMyA5IDkgMCAwIDAtLjAxNS0uMjg2IDQuNSA0LjUgMCAwIDEgLjAxNS0uODI5Yy4wNDctLjQxOC4xNDctLjgzLjI5Ni0xLjIyM0EzLjcgMy43IDAgMCAxIDUuNTQgOS4wNWEyLjkgMi45IDAgMCAxIC45MjItLjc0MnEuNTQxLS4yOCAxLjI0Ni0uMjhjLjQ3IDAgLjg2OS4wOTMgMS4yMy4yOHEuNTQxLjI4MS45MjIuNzQyLjM3OS40NjEuNTg3IDEuMDU3dC4yMjUgMS4yNDZINS42MjVsLjAwNC45NTdoNi4xODJhNy4zIDcuMyAwIDAgMC0uMTgtMS45MjQgNC45IDQuOSAwIDAgMC0uNzE1LTEuNjh6Ii8+PC9zdmc+"/>
+  <text x="76.0" y="23.5" text-anchor="middle" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12.5" font-weight="600">Express.js</text>
+</svg>
