@@ -18,13 +18,13 @@
 
 ### About Me
 
-Saya adalah pengembang perangkat lunak yang sedang fokus mendalami ekosistem **Full-Stack Development** dan **Web Development**. Saat ini saya aktif memperkuat fondasi pemrograman menggunakan **JavaScript**, **PHP**, dan **Python**, sekaligus mengeksplorasi pengembangan aplikasi web modern dengan framework **Laravel** di sisi *backend* dan **Vue.js** di sisi *frontend*.
+Saya adalah mahasiswa IT yang sedang fokus mendalami ekosistem **Full-Stack Development** dan **Web Development**. Saat ini saya aktif memperkuat fondasi pemrograman menggunakan **JavaScript**, **PHP**, dan **Python**, sekaligus mengeksplorasi pengembangan aplikasi web modern dengan framework **Laravel** di sisi *backend* dan **Vue.js** di sisi *frontend*.
 
 Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang antarmuka yang bersih, responsif, dan mudah digunakan, hingga menyusun arsitektur server, REST API, serta pengelolaan basis data yang rapi dan terstruktur.
 
 - **Fokus Utama:** Full-Stack Web Development & Modern UI/UX
 - **Sedang Didalami:** PHP, Python, JavaScript, Laravel, dan Vue.js
-- **Pendekatan Kerja:** *Hands-on prototyping*, penulisan kode yang bersih, dan *debugging* secara sistematis
+- **Pendekatan Kerja:** *Hands-on prototyping*, dan *debugging* secara sistematis
 - **Terbuka Untuk:** Diskusi teknis, kolaborasi proyek web, serta berbagi pengalaman seputar pengembangan perangkat lunak
 
 ---
@@ -50,9 +50,11 @@ Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang a
         <img src="https://img.shields.io/badge/Express.js-000000?style=flat-square&logo=express&logoColor=white" alt="Express.js" />
         <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" />
       </p>
-      <p align="center">
-        <a href="https://github.com/Dlyaan45?tab=repositories"><b>Lihat Repositori &rarr;</b></a>
-      </p>
+<p align="center">
+  <a href="https://github.com/Dlyaan45/NAMA-REPO-ANDA">
+    <img src="./btn-repo.svg" alt="Lihat Repositori" />
+  </a>
+</p>
     </td>
     <td width="50%" valign="top">
       <h4 align="center">Offline QC System (YOLOv8 & OpenCV)</h4>
@@ -64,9 +66,11 @@ Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang a
         <img src="https://img.shields.io/badge/YOLOv8-f59e0b?style=flat-square&logo=yolo&logoColor=white" alt="YOLOv8" />
         <img src="https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white" alt="OpenCV" />
       </p>
-      <p align="center">
-        <a href="https://github.com/Dlyaan45?tab=repositories"><b>Lihat Repositori &rarr;</b></a>
-      </p>
+<p align="center">
+  <a href="https://github.com/Dlyaan45/NAMA-REPO-ANDA">
+    <img src="./btn-repo.svg" alt="Lihat Repositori" />
+  </a>
+</p>
     </td>
   </tr>
   <tr>
@@ -80,9 +84,11 @@ Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang a
         <img src="https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white" alt="Dart" />
         <img src="https://img.shields.io/badge/UI%2FUX-Teal%20%26%20Blue-14b8a6?style=flat-square" alt="UI/UX" />
       </p>
-      <p align="center">
-        <a href="https://github.com/Dlyaan45?tab=repositories"><b>Lihat Repositori &rarr;</b></a>
-      </p>
+<p align="center">
+  <a href="https://github.com/Dlyaan45/NAMA-REPO-ANDA">
+    <img src="./btn-repo.svg" alt="Lihat Repositori" />
+  </a>
+</p>
     </td>
   </tr>
 </table>
