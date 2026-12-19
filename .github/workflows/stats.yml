@@ -2,7 +2,7 @@ name: Update stats
 
 on:
   schedule:
-    - cron: "0 */6 * * *"   # jalan otomatis setiap 6 jam
+    - cron: "0 */0.5 * * *"   # jalan otomatis setiap 6 jam
   workflow_dispatch:         # bisa dijalankan manual dari tab Actions
   push:
     branches: [main]
@@ -28,11 +28,12 @@ jobs:
         run: python stats.py
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GH_STATS_TOKEN: ${{ secrets.GH_STATS_TOKEN }}
 
       - name: Commit and push if changed
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add connect-badges/github-stats.svg
+          git add connect-badges/github-stats.svg connect-badges/top-langs.svg connect-badges/streak.svg
           git diff --staged --quiet || git commit -m "chore: update github stats"
           git push
