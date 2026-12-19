@@ -1,0 +1,39 @@
+<svg width="495" height="150" viewBox="0 0 495 150" fill="none" xmlns="http://www.w3.org/2000/svg">
+
+  <style>
+    .pulse { animation: pulse 2.8s ease-in-out infinite; }
+    .runner { animation: run 5s linear infinite; }
+    .fade { opacity: 0; animation: fadeIn .7s ease-out forwards; }
+    .glow { animation: glow 2.8s ease-in-out infinite; }
+    .grow { transform-origin: left center; animation: grow 1.2s ease-out both; }
+    @keyframes pulse { 0%,100% { stroke-opacity:.45; } 50% { stroke-opacity:.9; } }
+    @keyframes run { from { stroke-dashoffset:0; } to { stroke-dashoffset:-100; } }
+    @keyframes fadeIn { from { opacity:0; transform:translateY(6px); } to { opacity:1; transform:none; } }
+    @keyframes glow { 0%,100% { opacity:.8; } 50% { opacity:1; } }
+    @keyframes grow { from { transform:scaleX(0); } to { transform:scaleX(1); } }
+  </style>
+  <rect x="2" y="2" width="491" height="146" rx="16" fill="#0d1117" stroke="#f59e0b" stroke-width="1.2" class="pulse"/>
+  <rect x="2" y="2" width="491" height="146" rx="16" pathLength="100"
+        stroke="#fbbf24" stroke-width="2" stroke-linecap="round" stroke-dasharray="8 92" class="runner"/>
+
+  <line x1="165.0" y1="30" x2="165.0" y2="120" stroke="#30363d"/>
+  <line x1="330.0" y1="30" x2="330.0" y2="120" stroke="#30363d"/>
+
+  <g class="glow">
+    <text x="82.5" y="68" text-anchor="middle" fill="#f59e0b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="800">47</text>
+  </g>
+  <text x="82.5" y="92" text-anchor="middle" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">Total Contributions</text>
+  <text x="82.5" y="110" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5">Jan 01, 2026 - Present</text>
+
+  <circle cx="247.5" cy="62" r="34" stroke="#30363d" stroke-width="4"/>
+  <circle cx="247.5" cy="62" r="34" stroke="#f59e0b" stroke-width="4" stroke-linecap="round" class="pulse"/>
+  <text x="247.5" y="70" text-anchor="middle" fill="#f59e0b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="26" font-weight="800">1</text>
+  <text x="247.5" y="118" text-anchor="middle" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="700">Current Streak</text>
+  <text x="247.5" y="134" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5">Dec 19, 2026</text>
+
+  <g class="glow">
+    <text x="412.5" y="68" text-anchor="middle" fill="#f59e0b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="30" font-weight="800">3</text>
+  </g>
+  <text x="412.5" y="92" text-anchor="middle" fill="#e6edf3" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="12" font-weight="600">Longest Streak</text>
+  <text x="412.5" y="110" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="9.5">Jun 10, 2026 - Jun 12, 2026</text>
+</svg>
