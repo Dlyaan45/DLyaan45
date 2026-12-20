@@ -24,14 +24,11 @@ Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang a
 
 ---
 
-<h3 align="center">🛠️ Tech Stack & Tools</h3>
-
-### 🛠️ Tech Stack & Tools
+<h3 align="center">Tech Stack & Tools</h3>
 
 <p align="center">
   <img src="tech-badges-animated/html5.svg" alt="HTML5" />
   <img src="tech-badges-animated/css3.svg" alt="CSS3" />
-  <img src="tech-badges-animated/tailwind.svg" alt="Tailwind CSS" />
   <img src="tech-badges-animated/javascript.svg" alt="JavaScript" />
   <img src="tech-badges-animated/vue.svg" alt="Vue.js" />
   <img src="tech-badges-animated/php.svg" alt="PHP" />
@@ -40,11 +37,6 @@ Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang a
   <img src="tech-badges-animated/express.svg" alt="Express.js" />
   <img src="tech-badges-animated/python.svg" alt="Python" />
   <img src="tech-badges-animated/mysql.svg" alt="MySQL" />
-  <img src="tech-badges-animated/tensorflow.svg" alt="TensorFlow" />
-  <img src="tech-badges-animated/yolov8.svg" alt="YOLOv8" />
-  <img src="tech-badges-animated/opencv.svg" alt="OpenCV" />
-  <img src="tech-badges-animated/flutter.svg" alt="Flutter" />
-  <img src="tech-badges-animated/dart.svg" alt="Dart" />
   <img src="tech-badges-animated/git.svg" alt="Git" />
   <img src="tech-badges-animated/github.svg" alt="GitHub" />
   <img src="tech-badges-animated/vscode.svg" alt="VS Code" />
@@ -113,10 +105,10 @@ Saya senang membangun aplikasi web dari hulu ke hilir — mulai dari merancang a
   <a href="https://github.com/Dlyaan45">
     <img src="connect-badges/connect-github.svg" alt="GitHub" />
   </a>
-  <a href="https://linkedin.com/in/USERNAME-KAMU">
+  <a href="https://www.linkedin.com/in/adlie-ananva-b9880b452">
     <img src="connect-badges/connect-linkedin.svg" alt="LinkedIn" />
   </a>
-  <a href="mailto:EMAIL-KAMU@gmail.com">
+  <a href="mailto:madlieadiananva@gmail.com">
     <img src="connect-badges/connect-email.svg" alt="Email" />
   </a>
 </p>
