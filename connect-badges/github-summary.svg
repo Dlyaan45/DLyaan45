@@ -21,7 +21,7 @@
   </g>
   <text x="80.0" y="68" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2">FOLLOWERS</text>
   <g class="glow" style="animation-delay:0.3s">
-    <text x="240.0" y="46" text-anchor="middle" fill="#f59e0b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="26" font-weight="800">3</text>
+    <text x="240.0" y="46" text-anchor="middle" fill="#f59e0b" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="26" font-weight="800">4</text>
   </g>
   <text x="240.0" y="68" text-anchor="middle" fill="#8b949e" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" letter-spacing="2">REPOS</text>
   <line x1="160.0" y1="22" x2="160.0" y2="68" stroke="#30363d" stroke-width="1"/>
